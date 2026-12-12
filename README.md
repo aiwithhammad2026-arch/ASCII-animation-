@@ -1,34 +1,32 @@
 # ASCII Eyes
 
-Turns a video into a live ASCII animation using Python and pygame. The characters draw in at the start, like a line-art reveal, then play the video frame by frame.
+Turns a video into a live ASCII animation using Python, OpenCV, NumPy, and pygame. The characters draw in at the start like a line-art reveal, then play the video frame by frame.
 
-## Demo
+## Input video
 
-`ascii_eyes_vscode.mp4` shows the animation on top and the code being typed in VS Code below.
+The animation uses `her_eyes.mp4`, included in this project folder.
 
 ## Project structure
 
 ```
-ascii-eyes/
+.
 ├── ascii_eyes.py
-├── 1000105898.mp4
-├── ascii_eyes_vscode.mp4
+├── her_eyes.mp4
 ├── README.md
-└── requirements.txt
+└── requirement.txt
 ```
 
 ## Setup
 
-```
-pip install -r requirements.txt
+```bash
+python -m pip install -r requirement.txt
 ```
 
 ## Run
 
-1. Put `ascii_eyes.py` and `1000105898.mp4` in the same folder.
-2. Run:
+Run this command from the project folder:
 
-```
+```bash
 python ascii_eyes.py
 ```
 
